@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .bg-dot-grid {
+    background-image: radial-gradient(circle, #3B82F6 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+}

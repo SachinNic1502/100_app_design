@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "ScanSwift",
+    "slug": "scanswift",
+    "version": "1.0.0",
+    "orientation": "portrait",
+
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-screen.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#020617"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#020617",
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "jsEngine": "jsc",
+      "darkMode": "class"
+    },
+
+    "scheme": "scanswift",
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-sharing"
+    ]
+  }
+}

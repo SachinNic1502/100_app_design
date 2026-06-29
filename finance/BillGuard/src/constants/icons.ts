@@ -1,0 +1,42 @@
+export const icons = {
+  // Navigation
+  home: '🏠',
+  subscriptions: '💳',
+  analytics: '📊',
+  settings: '⚙️',
+  
+  // Subscription related
+  netflix: '🎬',
+  spotify: '🎵',
+  youtube: '▶️',
+  amazon: '📦',
+  apple: '🍎',
+  google: '🔍',
+  microsoft: '💻',
+  adobe: '🎨',
+  dropbox: '☁️',
+  slack: '💬',
+  zoom: '📹',
+  
+  // General
+  check: '✓',
+  close: '✕',
+  warning: '⚠️',
+  danger: '⛔',
+  star: '⭐',
+  fire: '🔥',
+  trophy: '🏆',
+  calendar: '📅',
+  clock: '⏰',
+  money: '💰',
+  card: '💳',
+  bell: '🔔',
+  search: '🔍',
+  filter: '🔽',
+  plus: '+',
+  minus: '-',
+  edit: '✏️',
+  delete: '🗑️',
+  back: '←',
+  forward: '→',
+};
